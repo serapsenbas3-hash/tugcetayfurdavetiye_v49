@@ -1,0 +1,62 @@
+
+/* Basic reset */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body,#wrapper{height:100%}
+body{font-family:Calibri, Arial, sans-serif;background:#fff;color:#111;}
+
+/* Pages */
+.page{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;overflow:hidden}
+.bg-image{position:absolute;inset:0;background-size:cover;background-position:center;filter:blur(6px);transform:scale(1.02);}
+.page1 .bg-image{background-image:url('ahlar_koprusu.png');filter:blur(6px);opacity:0.75;background-color:rgba(255,255,255,0.2);}
+.page2 .bg-image{background-image:url('cerceve.jpg');filter:blur(0px);opacity:1;}
+.page3 .bg-image{background-image:url('isteme.jpg');filter:blur(0px);opacity:1;}
+
+/* overlay to lighten page1 so text is clearer */
+.page1::before{content:'';position:absolute;inset:0;background:rgba(255,255,255,0.45);pointer-events:none}
+
+/* content */
+.content{position:relative;z-index:2;max-width:900px;text-align:center;padding:20px}
+
+/* 1.sayfa text styles */
+.names{font-family:'Times New Roman',Times,serif;font-weight:700;font-style:italic;font-size:36px;color:#000;margin-bottom:12px}
+.invite{font-family:'Times New Roman',Times,serif;font-style:italic;font-size:18px;color:#000;margin-bottom:8px}
+.parents{font-family:'Times New Roman',Times,serif;font-style:italic;font-size:16px;color:#000;letter-spacing:1px}
+.spacer{display:inline-block;width:40ch} /* approx 40 spaces */
+
+.scroll-down{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);font-family:Calibri,Arial,sans-serif;color:#000;background:transparent;font-size:14px;z-index:3;}
+
+/* 2.sayfa */
+.section-title{font-size:22px;margin-bottom:12px;font-weight:700;text-align:center}
+.info-box{background:rgba(255,255,255,0.85);padding:22px;border-radius:10px;max-width:720px;margin:0 auto;font-size:16px;color:#111;line-height:1.4;text-align:left}
+.info-box p{margin-bottom:8px}
+.map-btn{display:inline-block;padding:10px 16px;background:#138000;color:#fff;border-radius:6px;text-decoration:none}
+
+/* 3.sayfa form */
+.form-wrapper{position:relative;max-width:360px;margin:0 auto;background:rgba(255,255,255,0.9);padding:14px;border-radius:8px;text-align:center}
+.form-wrapper h3{margin-bottom:8px;font-family:'Times New Roman',Times,serif;font-style:italic}
+.form-wrapper input[type="text"],.form-wrapper input[type="number"]{width:100%;padding:8px;margin:8px 0;border:1px solid #bbb;border-radius:4px;font-size:14px}
+.submit-btn{background:#138000;color:#fff;border:none;padding:10px 16px;border-radius:6px;cursor:pointer}
+
+/* accessibility */
+.sr{position:absolute;left:-9999px;}
+
+/* responsive tweaks */
+@media (min-width:600px){
+  .names{font-size:48px}
+  .invite{font-size:20px}
+  .parents{font-size:18px}
+  .info-box{font-size:18px;padding:28px}
+}
+
+
+.parents-left {
+    display: inline-block;
+    margin-right: 40px;
+}
+.parents-right {
+    display: inline-block;
+}
+
+.page3-form {
+    margin-top: 120px; /* push form lower */
+}
